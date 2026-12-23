@@ -133,9 +133,7 @@ $status = $opportunity['status'];
 
 $allowedTypes = [
     'job',
-    'internship',
-    'training',
-    'part-time'
+    'internship'
 ];
 
 $allowedStatuses = [

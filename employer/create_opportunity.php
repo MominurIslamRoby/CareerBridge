@@ -68,9 +68,7 @@ $status = 'open';
 
 $allowedTypes = [
     'job',
-    'internship',
-    'training',
-    'part-time'
+    'internship'
 ];
 
 $allowedStatuses = [
